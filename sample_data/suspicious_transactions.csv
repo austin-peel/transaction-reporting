@@ -1,0 +1,21 @@
+target_address,exposure_uuid,risk_score_100,direction,hop_count,transaction_hash,transaction_timestamp,asset_id,asset_symbol,counterparty_name,counterparty_address,counterparty_category,severity_level,exposure_amount_usd,rank
+0x6789012345abcdef6789012345abcdef67890123,uuid-001,92.1,OUTGOING,1,0xhash001abcdef001,2024-09-15T14:32:00,1,BTC,Hydra Market,0xcounterparty001,darknet market,severe,150000.00,1
+0xa123456789abcdefa123456789abcdefa1234567,uuid-002,88.7,INCOMING,1,0xhash002abcdef002,2024-10-22T09:15:00,2,ETH,OFAC Sanctioned Wallet,0xcounterparty002,sanctioned entity,severe,120000.00,1
+0x1234567890abcdef1234567890abcdef12345678,uuid-003,85.5,OUTGOING,1,0xhash003abcdef003,2024-11-08T16:45:00,3,USDT,Tornado Cash,0xcounterparty003,mixing,high,75000.00,1
+0x6789012345abcdef6789012345abcdef67890123,uuid-004,92.1,INCOMING,2,0xhash004abcdef004,2024-08-20T11:22:00,1,BTC,Unknown Ransomware,0xcounterparty004,ransomware,severe,95000.00,2
+0xa123456789abcdefa123456789abcdefa1234567,uuid-005,88.7,OUTGOING,1,0xhash005abcdef005,2024-10-28T13:55:00,2,ETH,Lazarus Group,0xcounterparty005,terrorist financing,severe,85000.00,2
+0x3456789012abcdef3456789012abcdef34567890,uuid-006,68.9,INCOMING,1,0xhash006abcdef006,2024-12-01T08:30:00,4,USDC,Scam Service,0xcounterparty006,scam,high,65000.00,1
+0xb234567890abcdefb234567890abcdefb2345678,uuid-007,62.4,OUTGOING,1,0xhash007abcdef007,2024-11-15T19:10:00,3,USDT,ChipMixer,0xcounterparty007,mixing,high,55000.00,1
+0x2345678901abcdef2345678901abcdef23456789,uuid-008,72.3,INCOMING,2,0xhash008abcdef008,2024-09-28T21:45:00,1,BTC,Silk Road 3.0,0xcounterparty008,darknet market,severe,48000.00,1
+0x1234567890abcdef1234567890abcdef12345678,uuid-009,85.5,INCOMING,1,0xhash009abcdef009,2024-10-05T10:20:00,2,ETH,Fraud Shop X,0xcounterparty009,fraud shop,severe,42000.00,2
+0x3456789012abcdef3456789012abcdef34567890,uuid-010,68.9,OUTGOING,2,0xhash010abcdef010,2024-11-22T15:35:00,5,SOL,Drug Vendor Network,0xcounterparty010,drug vendor,high,38000.00,2
+0x6789012345abcdef6789012345abcdef67890123,uuid-011,92.1,OUTGOING,3,0xhash011abcdef011,2024-07-18T12:00:00,1,BTC,Stolen Funds Wallet,0xcounterparty011,stolen funds,severe,35000.00,3
+0xb234567890abcdefb234567890abcdefb2345678,uuid-012,62.4,INCOMING,1,0xhash012abcdef012,2024-10-10T17:28:00,3,USDT,Sinbad Mixer,0xcounterparty012,mixing,high,32000.00,2
+0x4567890123abcdef4567890123abcdef45678901,uuid-013,55.2,OUTGOING,1,0xhash013abcdef013,2024-12-05T14:50:00,2,ETH,Malware Operator,0xcounterparty013,malware,high,28000.00,1
+0x2345678901abcdef2345678901abcdef23456789,uuid-014,72.3,OUTGOING,1,0xhash014abcdef014,2024-09-12T22:15:00,4,USDC,Illicit Actor Org,0xcounterparty014,illicit actor-org,high,25000.00,2
+0xa123456789abcdefa123456789abcdefa1234567,uuid-015,88.7,INCOMING,3,0xhash015abcdef015,2024-11-01T06:40:00,1,BTC,Seized Funds Address,0xcounterparty015,seized funds,severe,22000.00,3
+0x5678901234abcdef5678901234abcdef56789012,uuid-016,45.8,INCOMING,2,0xhash016abcdef016,2024-10-18T11:05:00,2,ETH,Scam Token,0xcounterparty016,scam,high,18000.00,1
+0xc345678901abcdefc345678901abcdefc3456789,uuid-017,51.6,OUTGOING,1,0xhash017abcdef017,2024-11-28T09:30:00,3,USDT,No KYC Exchange,0xcounterparty017,no kyc exchange,medium,15000.00,1
+0x3456789012abcdef3456789012abcdef34567890,uuid-018,68.9,INCOMING,3,0xhash018abcdef018,2024-12-10T16:22:00,5,SOL,Child Abuse Material,0xcounterparty018,child abuse material,severe,12000.00,3
+0x1234567890abcdef1234567890abcdef12345678,uuid-019,85.5,OUTGOING,2,0xhash019abcdef019,2024-08-30T20:55:00,1,BTC,Special Measures Entity,0xcounterparty019,special measures,severe,10000.00,3
+0x4567890123abcdef4567890123abcdef45678901,uuid-020,55.2,INCOMING,2,0xhash020abcdef020,2024-09-05T13:12:00,2,ETH,Sanctioned Jurisdiction,0xcounterparty020,sanctioned jurisdiction,severe,8500.00,2
